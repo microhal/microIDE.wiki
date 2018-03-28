@@ -1,3 +1,8 @@
+# About inst.py
+inst.py is main file used for microide installer generation. This script is prepared to generate linux and windows installers. 
+- linux installer is provided as a bash script.
+- windows installers uses Inno Setup program to generate executable installer file. Generation is made from linux platform so to work properly you have to install Inno Setup via wine.
+
 # Generate Linux installer
 To generate linux installer you have to run python script <b>inst.py</b> with <b>--makeLinuxInstaller</b> parameter.<br>
 <br>
