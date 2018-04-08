@@ -23,5 +23,10 @@ List of eclipse plug-ins:
 - [GNU MCU Eclipse](https://gnu-mcu-eclipse.github.io/) plugins that integrate ARM toolchain and OpenOCD with eclipse.
 - [cppcheclipse](https://github.com/kwin/cppcheclipse/) plugin used to integrate Cppcheck with eclipse
 
+# Linux installation
+
+# Windows installation
+After selecting components to install, installer will download all required installers to your <b>Document</b> directory. All files will be stored in microIDE_installer folder. We are storing this files because sometimes downloading of some files may fail so when you will restart installer only missing files will be downloaded. <br>
+<b>Note:</b> Currently we don't check if file was downloaded properly. In case of corrupted file you have to remove it from <b>microIDE_installer</b> directory.
 
  
